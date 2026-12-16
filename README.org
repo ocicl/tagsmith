@@ -1,0 +1,9 @@
+* tagsmith
+
+A pure Common Lisp library for reading and updating audio tags and properties across many formats.
+
+|---------+------------------------------------------------------------|
+| source  | git:https://github.com/enikesha/tagsmith.git              |
+| commit  | 0000000                                                    |
+| systems | tagsmith                                                  |
+|---------+------------------------------------------------------------|

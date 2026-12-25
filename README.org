@@ -4,6 +4,6 @@ A pure Common Lisp library for reading and updating audio tags and properties ac
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/enikesha/tagsmith.git              |
-| commit  | 5628bc0                                                    |
+| commit  | 4dfb6e6                                                    |
 | systems | tagsmith                                                  |
 |---------+------------------------------------------------------------|
